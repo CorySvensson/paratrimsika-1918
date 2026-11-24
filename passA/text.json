@@ -1,0 +1,199 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीदेवी उवाच",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Centred heading in medium type below the ornament that closes the opening verses; smaller than the root-verse type.",
+   "crop: passA/crops/p007_v1.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": "1",
+  "kind": "verse",
+  "deva": "अनुत्तरं कथं देव सद्यः कौलिकसिद्धिदम् । येन विज्ञातमात्रेण खेचरीसमतां व्रजेत् ॥ १ ॥",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Large type, four indented lines (pādas b and d further indented).",
+   "crop: passA/crops/p007_v1.png",
+   "Page's MS-reading notes (pa. 9, 10, 12) concern commentary lines, not the verse (crop passA/crops/p007_notes.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एतद्गुह्यं महागुह्यं कथय स्व मम प्रभो ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "52",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 2, unnumbered, in large type at the foot of the page after the commentary closing verse 1 (… उक्तनयेन ॥ १ ॥). The second half (numbered 2) is printed only on scan p. 65, after the commentary on this half.",
+   "Printed with a visible space: 'कथय स्व' (two words), recorded as printed.",
+   "crop: passA/crops/p056_v2a.png; the page's MS note (pa. 6) concerns commentary (crop passA/crops/p056_notes.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "2",
+  "kind": "verse",
+  "deva": "हृदयस्था तु या शक्तिः कौलिकी कुलनायिका । तां मे कथय देवेश येन तृप्तिं लभाम्यहम् ॥ २ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "61",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 2 with the number; large type at the head of the page.",
+   "crop: passA/crops/p065_v2b.png; MS notes pa. 7, 8, 12 concern commentary (crop passA/crops/p065_notes.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीभैरव उवाच",
+  "scan_page": [
+   67
+  ],
+  "printed_page": "63",
+  "uncertain": [],
+  "notes": [
+   "Speaker line in large type, indented, after the commentary words 'तदत्र प्रश्नसर्वस्वे' (commentary type, not transcribed). The commentary on it follows on the same page before verse 3.",
+   "crop: passA/crops/p067_speaker.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": "3",
+  "kind": "verse",
+  "deva": "शृणु देवि महाभागे उत्तरस्याप्यनुत्तरम् ॥ ३ ॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [],
+  "notes": [
+   "Printed as a half-verse (two lines) with number 3, in large type directly after a block of quoted Prakrit lines in smaller type (not transcribed).",
+   "crop: passA/crops/p069_v3_4.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "4",
+  "kind": "verse",
+  "deva": "कौलिकोऽयं विधिर्देवि मम हृद्वयोम्न्यवस्थितः । कथयामि सुरेशानि सद्यः कौलिकसिद्धिदम् ॥४॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [
+   "हृद्वयोम्न्य: the type shows the stacked द्व ligature followed by a full यो with no virama sign; read as printed. Alternative: the type may intend द्व्यो (हृद्व्योम्न्यवस्थितः)."
+  ],
+  "notes": [
+   "sic: printed हृद्वयोम्न्यवस्थितः (expected हृद्व्योम्न्यवस्थितः), possibly a type convention for द्व्य; see crop passA/crops/p069_zoom.png.",
+   "Number printed without spaces: ॥४॥.",
+   "crop: passA/crops/p069_v3_4.png; MS note pa. 4 concerns commentary (crop passA/crops/p069_notes.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "5",
+  "kind": "verse",
+  "deva": "अथाद्यास्तिथयः सर्वे स्वरा बिन्द्ववसानगाः । तदन्तः कालयोगेन सोमसूर्यौ प्रकीर्तितौ ॥ ५ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [],
+  "notes": [
+   "Preceded by the word 'तद्यथा' in smaller (commentary-size) type on its own indented line, after the commentary closing ॥ ४ ॥; not transcribed as root.",
+   "crop: passA/crops/p101_v4end_5_6.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "6",
+  "kind": "verse",
+  "deva": "पृथिव्यादीनि तत्त्वानि पुरुषान्तानि पञ्चसु । क्रमात्कादिषु वर्गेषु मकारान्तेषु सुव्रते ॥ ६ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p101_v4end_5_6.png; zoom passA/crops/p101_zoom.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": "7",
+  "kind": "verse",
+  "deva": "वाय्वग्निसलिलेन्द्राणां धारणानां चतुष्टयम् । तदूर्ध्वं शादि विख्यातं पुरस्ताद्ब्रह्मपञ्चकम् ॥ ७ ॥",
+  "scan_page": [
+   101,
+   102
+  ],
+  "printed_page": "97-98",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 101, second half with the number at the head of scan p. 102; continuous large-type block across the page turn.",
+   "crops: passA/crops/p101_v4end_5_6.png, passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "8",
+  "kind": "verse",
+  "deva": "अमूला तत्क्रमाज्ज्ञेया क्षान्ता सृष्टिरुदाहृता । सर्वेषामेव मन्त्राणां विद्यानां च यशस्विनि ॥ ८ ॥",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "इयं योनिः समाख्याता सर्वतन्त्रेषु सर्वदा ।",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 9, unnumbered, large type, followed by commentary (scan pp. 102-221). The second half with number 9 is printed on scan p. 222.",
+   "Page's MS note (pa. 10, कौलिकसृष्टीति) concerns the commentary line 'तत्राकुलमनुत्तरमेव कौलिकं – सृष्टिरूपमिति', not the verse (crop passA/crops/p102_v9a.png).",
+   "crop: passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": []
+ }
+]
