@@ -522,5 +522,121 @@
    "crop: passB/crops/p262_v25.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "26",
+  "kind": "verse",
+  "deva": "मूर्ध्नि वक्त्रे च हृदये गुह्ये मूर्तौ तथैव च । न्यासं कृत्वा शिखां बद्ध्वा सप्तविंशतिमन्त्रिताम् ॥ २६ ॥",
+  "scan_page": [
+   264,
+   265
+  ],
+  "printed_page": "260-261",
+  "uncertain": [
+   "वक्त्रे: conjunct printed compactly, read क्त्र (alternative वक्रे)",
+   "बद्ध्वा: stacked conjunct read द्ध्व (alternative बद्धा)"
+  ],
+  "notes": [
+   "one printing broken only by the page turn: first half at foot of scan 264 after 'इत्याकाङ्क्षां निर्णिनीषुर्ग्रन्थान्तरमवतारयति' (commentary), second half at head of scan 265",
+   "crops: passB/crops/p264_v26a.png, passB/crops/p265_v26b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "27",
+  "kind": "verse",
+  "deva": "एकैकं तु दिशां बन्धं दशानामपि योजयेत् । तालत्रयं पुरा दत्त्वा सशब्दं विघ्नशान्तये ॥ २७ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p265_v27.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "28",
+  "kind": "verse",
+  "deva": "शिखासंख्याभिजप्तेन तोयेनाभ्युक्षयेत्ततः । पुष्पादिकं क्रमात्सर्वं लिङ्गे वा स्थण्डिलेऽथ वा ॥२८॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "closing ॥२८॥ printed without inner spaces",
+   "crop: passB/crops/p265_v28.png; footnote crop passB/crops/p265_fn_v28.png"
+  ],
+  "footnotes": [
+   "पं० ७ ग० पु० शिखासप्ताभिजप्तेनेति पाठः ।  (attached to page line 7 = शिखासंख्याभिजप्तेन; reading of the small-type variant शिखासप्ताभिजप्तेनेति somewhat uncertain)"
+  ]
+ },
+ {
+  "n": 36,
+  "printed_number": "29",
+  "kind": "verse",
+  "deva": "चतुर्दशाभिजप्तेन पुष्पेणासनकल्पना । तत्र सृष्टिं यजेद्वीरः पुनरेवासनं ततः ॥ २९ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p265_v29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "30",
+  "kind": "verse",
+  "deva": "सृष्टिं तु संपुटीकृत्य पश्चाद्यजनमारभेत् । सर्वतत्त्वसुसंपूर्णां सर्वाभरणभूषिताम् ॥ ३० ॥",
+  "scan_page": [
+   265,
+   266
+  ],
+  "printed_page": "261-262",
+  "uncertain": [],
+  "notes": [
+   "one printing broken only by the page turn (scan 265 foot, scan 266 head)",
+   "crops: passB/crops/p265_v30a.png, passB/crops/p266_v30b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "31",
+  "kind": "verse",
+  "deva": "यजेद्देवीं महेशानीं सप्तविंशतिमन्त्रिताम् । ततः सुगन्धिपुष्पैस्तु यथाशक्त्या समर्चयेत् ॥ ३१ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p266_v31.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": "32",
+  "kind": "verse",
+  "deva": "पूजयेत्परया भक्त्या आत्मानं च निवेदयेत् । एवं यजनमाख्यात-मग्निकार्येऽप्ययं विधिः ॥ ३२ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "line-break hyphen after आख्यात printed and kept literally",
+   "crop: passB/crops/p266_v32.png"
+  ],
+  "footnotes": []
  }
 ]
