@@ -1,0 +1,263 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ श्रीपरात्रिंशिकाग्रन्थः ।",
+  "scan_page": [
+   5
+  ],
+  "printed_page": "1 (unnumbered)",
+  "uncertain": [],
+  "notes": [
+   "'अथ' printed small above the large title line; the line below (श्रीमदभिनवगुप्ताचार्यकृततत्त्वविवेकाख्यव्याख्योपेतः ।) is a medium-type subtitle and is not part of the heading unit",
+   "crop: passB/crops/p005_heading.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीदेवी उवाच",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "centred, in a type smaller than the verse but larger than the commentary",
+   "crop: passB/crops/p007_speaker_devi.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": "1",
+  "kind": "verse",
+  "deva": "अनुत्तरं कथं देव सद्यः कौलिकसिद्धिदम् । येन विज्ञातमात्रेण खेचरीसमतां व्रजेत् ॥ १ ॥",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "four printed lines, second and fourth indented",
+   "crop: passB/crops/p007_v01.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एतद्गुह्यं महागुह्यं कथय स्व मम प्रभो ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "52",
+  "uncertain": [],
+  "notes": [
+   "first half of verse 2, printed alone (two lines, second indented) after the commentary on verse 1 ends '॥ १ ॥'",
+   "printed with a word space in 'कथय स्व' (kept as printed)",
+   "crop: passB/crops/p056_v02a.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": "2",
+  "kind": "verse",
+  "deva": "हृदयस्था तु या शक्तिः कौलिकी कुलनायिका । तां मे कथय देवेश येन तृप्तिं लभाम्यहम् ॥ २ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "61",
+  "uncertain": [],
+  "notes": [
+   "second half of verse 2 opens the page after long commentary on the first half",
+   "crop: passB/crops/p065_v02b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीभैरव उवाच",
+  "scan_page": [
+   67
+  ],
+  "printed_page": "63",
+  "uncertain": [],
+  "notes": [
+   "indented, in root-size type, after 'तदत्र प्रश्नसर्वस्वे' (commentary)",
+   "crop: passB/crops/p067_speaker_bhairava.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "3",
+  "kind": "verse",
+  "deva": "शृणु देवि महाभागे उत्तरस्याप्यनुत्तरम् ॥ ३ ॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [
+   "शृणु: initial conjunct could be read श्रृ (printed ligature); taken as शृ"
+  ],
+  "notes": [
+   "only one half-verse printed as verse 3, following an Apabhraṃśa passage in small type (not root)",
+   "crop: passB/crops/p069_v03_v04.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "4",
+  "kind": "verse",
+  "deva": "कौलिकोऽयं विधिर्देवि मम हृद्व्योम्न्यवस्थितः । कथयामि सुरेशानि सद्यः कौलिकसिद्धिदम् ॥४॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [],
+  "notes": [
+   "numbered ॥४॥ printed without inner spaces",
+   "crop: passB/crops/p069_v03_v04.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "5",
+  "kind": "verse",
+  "deva": "अथाद्यास्तिथयः सर्वे स्वरा बिन्द्ववसानगाः । तदन्तः कालयोगेन सोमसूर्यौ प्रकीर्तितौ ॥ ५ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [],
+  "notes": [
+   "introduced by 'तद्यथा' (indented, smaller type than the verse, treated as commentary, not recorded)",
+   "crop: passB/crops/p101_v05.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": "6",
+  "kind": "verse",
+  "deva": "पृथिव्यादीनि तत्त्वानि पुरुषान्तानि पञ्चसु । क्रमात्कादिषु वर्गेषु मकारान्तेषु सुव्रते ॥ ६ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [
+   "पृथिव्यादीनि: initial पृ printed in an old ligature form (looks like प्ट); read पृ"
+  ],
+  "notes": [
+   "crop: passB/crops/p101_v06.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "7",
+  "kind": "verse",
+  "deva": "वाय्वग्निसलिलेन्द्राणां धारणानां चतुष्टयम् । तदूर्ध्वं शादि विख्यातं पुरस्ताद्ब्रह्मपञ्चकम् ॥ ७ ॥",
+  "scan_page": [
+   101,
+   102
+  ],
+  "printed_page": "97-98",
+  "uncertain": [],
+  "notes": [
+   "one printing broken only by the page turn (no commentary between): first half at foot of scan 101, second half at head of scan 102",
+   "crops: passB/crops/p101_v07a.png, passB/crops/p102_v07b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": "8",
+  "kind": "verse",
+  "deva": "अमूला तत्क्रमाज्ज्ञेया क्षान्ता सृष्टिरुदाहृता । सर्वेषामेव मन्त्राणां विद्यानां च यशस्विनि ॥ ८ ॥",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [
+   "मन्त्राणां: anusvāra dot sits faintly over the ā-stroke; read मन्त्राणां"
+  ],
+  "notes": [
+   "crop: passB/crops/p102_v08.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "इयं योनिः समाख्याता सर्वतन्त्रेषु सर्वदा ।",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [],
+  "notes": [
+   "first half of verse 9, followed by very long commentary (scan 102-221) before the second half",
+   "crop: passB/crops/p102_v09a.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": "9",
+  "kind": "verse",
+  "deva": "चतुर्दशयुतं भद्रे तिथीशान्तसमन्वितम् ॥ ९ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "second half of verse 9, after 'तन्निरूपयति' (commentary)",
+   "crop: passB/crops/p222_v09b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "10",
+  "kind": "verse",
+  "deva": "तृतीयं ब्रह्म सुश्रोणि हृदयं भैरवात्मनः । एतन्नायोगिनीजातो नारुद्रो लभते स्फुटम् ॥ १० ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p222_v10.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": "11",
+  "kind": "verse",
+  "deva": "हृदयं देवदेवस्य सद्यो योगविमुक्तिदम् । अस्योच्चारे कृते सम्यङ्-मन्त्रमुद्रागणो महान् ॥ ११ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "line-break hyphen after सम्यङ् is printed and kept literally (सम्यङ्- / मन्त्रमुद्रागणो)",
+   "crop: passB/crops/p222_v11.png"
+  ],
+  "footnotes": []
+ }
+]
