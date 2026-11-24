@@ -195,5 +195,52 @@
    "crop: passA/crops/p102_v7_8.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": "9",
+  "kind": "verse",
+  "deva": "चतुर्दशयुतं भद्रे तिथीशान्तसमन्वितम् ॥ ९ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 9 with the number, large type, after the commentary word 'तन्निरूपयति' (commentary type). The first half is unit 12 (scan p. 102).",
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": "10",
+  "kind": "verse",
+  "deva": "तृतीयं ब्रह्म सुश्रोणि हृदयं भैरवात्मनः । एतन्नायोगिनीजातो नारुद्रो लभते स्फुटम् ॥ १० ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "11",
+  "kind": "verse",
+  "deva": "हृदयं देवदेवस्य सद्यो योगविमुक्तिदम् । अस्योच्चारे कृते सम्यङ्मन्त्रमुद्रागणो महान् ॥ ११ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'सम्यङ्-' with a hyphen; joined to the next line per protocol.",
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": []
  }
 ]
