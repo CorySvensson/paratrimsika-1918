@@ -373,5 +373,88 @@
    "crop: passB/crops/p224_v18.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "अदृष्टमण्डलोऽप्येवं यः कश्चिद्वेत्ति तत्त्वतः । स सिद्धिभाग्भवेन्नित्यं स योगी स च दीक्षितः ॥ १८॥",
+  "scan_page": [
+   255
+  ],
+  "printed_page": "251",
+  "uncertain": [
+   "अदृष्टमण्डलोऽप्येवं: दृ printed in old ligature form"
+  ],
+  "notes": [
+   "second printing of verse 18 (complete second half and the quarter left as dots at scan 224); introduced by 'तन्निरूपयति' (commentary)",
+   "the line 'यत्किंचिद्भैरवे तन्त्रे सर्वमस्मात्प्रसिद्ध्यति' is not reprinted here",
+   "crop: passB/crops/p255_v18_full.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनेन ज्ञातमात्रेण ज्ञायते सर्वशक्तिभिः ।",
+  "scan_page": [
+   257
+  ],
+  "printed_page": "253",
+  "uncertain": [],
+  "notes": [
+   "first half of verse 19, printed after the commentary on 18 ends ॥१८॥",
+   "crop: passB/crops/p257_v19a.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "19",
+  "kind": "verse",
+  "deva": "शाकिनीकुलसामान्यो भवेद्योगं विनापि हि ॥ १९ ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "second half of verse 19, after 'तथा' (commentary)",
+   "crop: passB/crops/p258_v19b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": "20",
+  "kind": "verse",
+  "deva": "अविधिज्ञो विधानज्ञो जायते यजनं प्रति ॥ २० ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "only one half-verse printed as verse 20, after 'किं च' (commentary)",
+   "crop: passB/crops/p258_v20.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": "21",
+  "kind": "verse",
+  "deva": "कालाग्निमादितः कृत्वा मायान्तं ब्रह्मदेहगम् । शिवो विश्वाद्यनन्तान्तः परं शक्तित्रयं मतम् ॥ २१ ॥",
+  "scan_page": [
+   259
+  ],
+  "printed_page": "255",
+  "uncertain": [],
+  "notes": [
+   "after 'तथाहि' (commentary)",
+   "crop: passB/crops/p259_v21.png"
+  ],
+  "footnotes": []
  }
 ]
