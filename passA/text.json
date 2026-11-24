@@ -1,5 +1,21 @@
 [
  {
+  "n": 0,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ श्रीपरात्रिंशिकाग्रन्थः ।",
+  "scan_page": [
+   5
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Title of the work at the head of the text (two lines: 'अथ' small, centred; 'श्रीपरात्रिंशिकाग्रन्थः ।' in display type). Above it, in small type, the invocation 'ओं तत्सत्स्वप्रकाशानन्दवपुषे शिवाय नमः ।' (best reading; partly under a library stamp, not part of the root, not transcribed as a unit). Below it, after an ornament, the subtitle 'श्रीमदभिनवगुप्ताचार्यकृततत्त्वविवेकाख्यव्याख्योपेतः ।' describes the commentary, so it is not included in the unit.",
+   "crop: passA/crops/p005_top.png"
+  ],
+  "footnotes": []
+ },
+ {
   "n": 1,
   "printed_number": null,
   "kind": "speaker",
@@ -590,6 +606,126 @@
   "notes": [
    "First half at the foot of scan p. 265, second half with the number at the head of scan p. 266; no commentary intervenes.",
    "crops: passA/crops/p265_v26_29.png, passA/crops/p265_zoom_paścād.png, passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "31",
+  "kind": "verse",
+  "deva": "यजेद्देवीं महेशानीं सप्तविंशतिमन्त्रिताम् । ततः सुगन्धिपुष्पैस्तु यथाशक्त्या समर्चयेत् ॥ ३१ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "32",
+  "kind": "verse",
+  "deva": "पूजयेत्परया भक्त्या आत्मानं च निवेदयेत् । एवं यजनमाख्यातमग्निकार्येऽप्ययं विधिः ॥ ३२ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'यजनमाख्यात-' with a hyphen; joined to 'मग्निकार्येऽप्ययं' per protocol.",
+   "crop: passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कृतपूजाविधिः सम्यक्स्मरन्बीजं प्रसिद्ध्यति ।",
+  "scan_page": [
+   273
+  ],
+  "printed_page": "269",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered half-verse in large type after the commentary line 'किमेवमुपासायां भवति? इत्यवतरति' (commentary type). The commentary on it follows; the next large-type block is verse 33 on scan p. 277.",
+   "Line 1 ends 'सम्यक्-' (virama + hyphen); joined literally to 'स्मरन्बीजं' per protocol.",
+   "crop: passA/crops/p273_v33a.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": "33",
+  "kind": "verse",
+  "deva": "आद्यन्तरहितं बीजं विकसत्तिथिमध्यगम् । हृत्पद्मान्तर्गतं ध्यायेत्सोमांशं नित्यमभ्यस्येत् ॥३३॥",
+  "scan_page": [
+   277
+  ],
+  "printed_page": "273",
+  "uncertain": [],
+  "notes": [
+   "After the commentary line 'तं योगमार्गं निरूपयितुं ग्रन्थशेषोऽवतरति' (commentary type).",
+   "Line 3 ends 'ध्यायेत्-' (virama + hyphen); joined literally to 'सोमांशं' per protocol.",
+   "Number printed tight: ॥३३॥.",
+   "crop: passA/crops/p277_v33.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": "34",
+  "kind": "verse",
+  "deva": "यान्यान्कामयते कामांस्तांस्ताञ्छीघ्रमवाप्नुयात् । अस्मात्प्रत्यक्षतामेति सर्वज्ञत्वं न संशयः ॥ ३४ ॥",
+  "scan_page": [
+   281
+  ],
+  "printed_page": "277",
+  "uncertain": [],
+  "notes": [
+   "After the commentary line 'किम् इत्थमभ्यासे सति भवति? इत्याह' (commentary type).",
+   "Line 1 ends 'कामां-' with a hyphen; joined to 'स्तांस्ताञ्छीघ्रमवाप्नुयात्'.",
+   "crop: passA/crops/p281_v34.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "35",
+  "kind": "verse",
+  "deva": "एवं मन्त्रफलावाप्तिरित्येतद्धृदयामलम् । एतदभ्यासतः सिद्धिः सर्वज्ञत्वमवाप्यते ॥ ३५ ॥",
+  "scan_page": [
+   281,
+   282
+  ],
+  "printed_page": "277-278",
+  "uncertain": [
+   "रित्येतद्धृदयामलम्: the conjunct after त is a stacked द-ध with a hook; read द्धृ (तद्धृदया-). Alternative: द्धु followed by द्र-like ligature; see crop passA/crops/p281_zoom.png."
+  ],
+  "notes": [
+   "First half at the foot of scan p. 281 after the commentary words 'सोऽयमुपसंहारग्रन्थः' (commentary type); second half with the number at the head of scan p. 282. No commentary intervenes.",
+   "Line 1 ends 'मन्त्रफलावाप्ति-' with a hyphen; joined to 'रित्येतद्धृदयामलम्'.",
+   "Running head of scan p. 282 prints the page number '१७८' (sic: printed १७८, expected २७८); the verse text is not affected.",
+   "crops: passA/crops/p281_v35a.png, passA/crops/p282_v35b.png, passA/crops/p282_zoom.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपरात्रिंशिका समाप्ता",
+  "scan_page": [
+   286
+  ],
+  "printed_page": "282",
+  "uncertain": [],
+  "notes": [
+   "Closing line of the work, in small type between rules, after the commentator's colophon 'समाप्तमिदं परात्रिंशिकातत्त्वविवरणम् ॥' and a closing verse; it is NOT in the large root-verse type. Included only because it is the work's closing line; it may refer to the volume as a whole rather than the root text alone. Printed without a final daṇḍa.",
+   "crop: passA/crops/p286_colophon.png"
   ],
   "footnotes": []
  }
