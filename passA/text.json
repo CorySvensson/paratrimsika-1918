@@ -508,5 +508,89 @@
    "crop: passA/crops/p262_v24_25.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "26",
+  "kind": "verse",
+  "deva": "मूर्ध्नि वक्त्रे च हृदये गुह्ये मूर्तौ तथैव च । न्यासं कृत्वा शिखां बद्ध्वा सप्तविंशतिमन्त्रिताम् ॥ २६ ॥",
+  "scan_page": [
+   264,
+   265
+  ],
+  "printed_page": "260-261",
+  "uncertain": [
+   "बद्ध्वा: the conjunct is a stacked द over ध with a व-like lower loop; read द्ध्व. Alternative: बद्धा (crop passA/crops/p265_zoom_baddhva.png)."
+  ],
+  "notes": [
+   "First half at the foot of scan p. 264, after the commentary line ending 'इत्याकाङ्क्षां निर्णिनीषुर्ग्रन्थान्तरमवतारयति' (commentary type); second half with the number at the head of scan p. 265. No commentary intervenes: scan p. 265 is entirely root verses 26-30a.",
+   "crops: passA/crops/p264_v26a.png, passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "27",
+  "kind": "verse",
+  "deva": "एकैकं तु दिशां बन्धं दशानामपि योजयेत् । तालत्रयं पुरा दत्त्वा सशब्दं विघ्नशान्तये ॥ २७ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "28",
+  "kind": "verse",
+  "deva": "शिखासंख्याभिजप्तेन तोयेनाभ्युक्षयेत्ततः । पुष्पादिकं क्रमात्सर्वं लिङ्गे वा स्थण्डिलेऽथ वा ॥२८॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "Number printed tight: ॥२८॥.",
+   "crops: passA/crops/p265_v26_29.png, passA/crops/p265_v27line.png"
+  ],
+  "footnotes": [
+   "Page foot, line-referenced note: 'पं० ७ ग० पु० शिखासप्ताभिजप्तेनेति पाठः ।' Line 7 of the page is the root line 'शिखासंख्याभिजप्तेन'; i.e. manuscript Ga reads शिखासप्ताभिजप्तेन (crop passA/crops/p265_note_zoom.png)."
+  ]
+ },
+ {
+  "n": 35,
+  "printed_number": "29",
+  "kind": "verse",
+  "deva": "चतुर्दशाभिजप्तेन पुष्पेणासनकल्पना । तत्र सृष्टिं यजेद्वीरः पुनरेवासनं ततः ॥ २९ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "30",
+  "kind": "verse",
+  "deva": "सृष्टिं तु संपुटीकृत्य पश्चाद्यजनमारभेत् । सर्वतत्त्वसुसंपूर्णां सर्वाभरणभूषिताम् ॥ ३० ॥",
+  "scan_page": [
+   265,
+   266
+  ],
+  "printed_page": "261-262",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 265, second half with the number at the head of scan p. 266; no commentary intervenes.",
+   "crops: passA/crops/p265_v26_29.png, passA/crops/p265_zoom_paścād.png, passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": []
  }
 ]
