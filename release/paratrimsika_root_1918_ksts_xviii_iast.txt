@@ -1,0 +1,47 @@
+Parātriṃśikā, root verses, as printed in Kashmir Series of Texts and Studies XVIII (1918, with Abhinavagupta's Vivṛti), ed. Mukunda Rāma Śāstrī.
+Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
+
+atha śrīparātriṃśikāgranthaḥ |
+śrīdevī uvāca
+anuttaraṃ kathaṃ deva sadyaḥ kaulikasiddhidam | yena vijñātamātreṇa khecarīsamatāṃ vrajet || 1 ||
+etadguhyaṃ mahāguhyaṃ kathaya sva mama prabho |
+hṛdayasthā tu yā śaktiḥ kaulikī kulanāyikā | tāṃ me kathaya deveśa yena tṛptiṃ labhāmyaham || 2 ||
+śrībhairava uvāca
+śṛṇu devi mahābhāge uttarasyāpyanuttaram || 3 ||
+kauliko'yaṃ vidhirdevi mama hṛdvayomnyavasthitaḥ | kathayāmi sureśāni sadyaḥ kaulikasiddhidam ||4||
+athādyāstithayaḥ sarve svarā bindvavasānagāḥ | tadantaḥ kālayogena somasūryau prakīrtitau || 5 ||
+pṛthivyādīni tattvāni puruṣāntāni pañcasu | kramātkādiṣu vargeṣu makārānteṣu suvrate || 6 ||
+vāyvagnisalilendrāṇāṃ dhāraṇānāṃ catuṣṭayam | tadūrdhvaṃ śādi vikhyātaṃ purastādbrahmapañcakam || 7 ||
+amūlā tatkramājjñeyā kṣāntā sṛṣṭirudāhṛtā | sarveṣāmeva mantrāṇāṃ vidyānāṃ ca yaśasvini || 8 ||
+iyaṃ yoniḥ samākhyātā sarvatantreṣu sarvadā |
+caturdaśayutaṃ bhadre tithīśāntasamanvitam || 9 ||
+tṛtīyaṃ brahma suśroṇi hṛdayaṃ bhairavātmanaḥ | etannāyoginījāto nārudro labhate sphuṭam || 10 ||
+hṛdayaṃ devadevasya sadyo yogavimuktidam | asyoccāre kṛte samyaṅmantramudrāgaṇo mahān || 11 ||
+sadyastanmukhatāmeti svadehāveśalakṣaṇam | muhūrtaṃ smarate yastu cumbakenābhimudritaḥ || 12 ||
+sa badhnāti tadā sarvaṃ mantramudrāgaṇaṃ naraḥ | atītānāgatānarthān pṛṣṭo'sau kathayatyapi || 13 ||
+praharādyadabhipretaṃ devatārūpamuccaran | sākṣātpaśyatyasaṃdigdhamākṛṣṭaṃ rudraśaktibhiḥ || 14 ||
+praharadvayamātreṇa vyomastho jāyate smaran | trayeṇa mātaraḥ sarvā yogīśvaryo mahābalāḥ || 15 ||
+vīrā vīreśvarāḥ siddhā balavāñchākinīgaṇaḥ | āgatya samayaṃ dattvā bhairaveṇa pracoditāḥ || 16 ||
+yacchanti paramāṃ siddhiṃ phalaṃ yadvā samīhitam | anena siddhāḥ setsyanti sādhayanti ca mantriṇaḥ || 17 ||
+yatkiṃcidbhairave tantre sarvamasmātprasiddhyati adṛṣṭamaṇḍalo'pyevaṃ .......................... || 18 ||
+adṛṣṭamaṇḍalo'pyevaṃ yaḥ kaścidvetti tattvataḥ | sa siddhibhāgbhavennityaṃ sa yogī sa ca dīkṣitaḥ || 18 ||
+anena jñātamātreṇa jñāyate sarvaśaktibhiḥ |
+śākinīkulasāmānyo bhavedyogaṃ vināpi hi || 19 ||
+avidhijño vidhānajño jāyate yajanaṃ prati || 20 ||
+kālāgnimāditaḥ kṛtvā māyāntaṃ brahmadehagam | śivo viśvādyanantāntaḥ paraṃ śaktitrayaṃ matam || 21 ||
+tadantarvarti yatkiṃcitśuddhamārge vyavasthitam | aṇurviśuddhamacirādaiśvaraṃ jñānamaśnute || 22 ||
+taccodakaḥ śivo jñeyaḥ sarvajñaḥ parameśvaraḥ | sarvago nirmalaḥ svacchastṛptaḥ svāyatanaḥ śuciḥ || 23 ||
+yathā nyagrodhabījasthaḥ śaktirūpo mahādrumaḥ | tathā hṛdayabījasthaṃ jagadetaccarācaram || 24 ||
+evaṃ yo vetti tattvena tasya nirvāṇagāminī | dīkṣā bhavatyasaṃdigdhā tilājyāhutivarjitā || 25 ||
+mūrdhni vaktre ca hṛdaye guhye mūrtau tathaiva ca | nyāsaṃ kṛtvā śikhāṃ baddhvā saptaviṃśatimantritām || 26 ||
+ekaikaṃ tu diśāṃ bandhaṃ daśānāmapi yojayet | tālatrayaṃ purā dattvā saśabdaṃ vighnaśāntaye || 27 ||
+śikhāsaṃkhyābhijaptena toyenābhyukṣayettataḥ | puṣpādikaṃ kramātsarvaṃ liṅge vā sthaṇḍile'tha vā ||28||
+caturdaśābhijaptena puṣpeṇāsanakalpanā | tatra sṛṣṭiṃ yajedvīraḥ punarevāsanaṃ tataḥ || 29 ||
+sṛṣṭiṃ tu saṃpuṭīkṛtya paścādyajanamārabhet | sarvatattvasusaṃpūrṇāṃ sarvābharaṇabhūṣitām || 30 ||
+yajeddevīṃ maheśānīṃ saptaviṃśatimantritām | tataḥ sugandhipuṣpaistu yathāśaktyā samarcayet || 31 ||
+pūjayetparayā bhaktyā ātmānaṃ ca nivedayet | evaṃ yajanamākhyātamagnikārye'pyayaṃ vidhiḥ || 32 ||
+kṛtapūjāvidhiḥ samyaksmaranbījaṃ prasiddhyati |
+ādyantarahitaṃ bījaṃ vikasattithimadhyagam | hṛtpadmāntargataṃ dhyāyetsomāṃśaṃ nityamabhyasyet ||33||
+yānyānkāmayate kāmāṃstāṃstāñchīghramavāpnuyāt | asmātpratyakṣatāmeti sarvajñatvaṃ na saṃśayaḥ || 34 ||
+evaṃ mantraphalāvāptirityetadrudrayāmalam | etadabhyāsataḥ siddhiḥ sarvajñatvamavāpyate || 35 ||
+iti śrīparātriṃśikā samāptā
