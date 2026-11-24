@@ -1,0 +1,776 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ श्रीपरात्रिंशिकाग्रन्थः ।",
+  "scan_page": [
+   5
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Title of the work at the head of the text (two lines: 'अथ' small, centred; 'श्रीपरात्रिंशिकाग्रन्थः ।' in display type). Above it, in small type, the invocation 'ओं तत्सत्स्वप्रकाशानन्दवपुषे शिवाय नमः ।' (best reading; partly under a library stamp, not part of the root, not transcribed as a unit). Below it, after an ornament, the subtitle 'श्रीमदभिनवगुप्ताचार्यकृततत्त्वविवेकाख्यव्याख्योपेतः ।' describes the commentary, so it is not included in the unit.",
+   "crop: passA/crops/p005_top.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 0
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीदेवी उवाच",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Centred heading in medium type below the ornament that closes the opening verses; smaller than the root-verse type.",
+   "crop: passA/crops/p007_v1.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 1
+ },
+ {
+  "n": 3,
+  "printed_number": "1",
+  "kind": "verse",
+  "deva": "अनुत्तरं कथं देव सद्यः कौलिकसिद्धिदम् । येन विज्ञातमात्रेण खेचरीसमतां व्रजेत् ॥ १ ॥",
+  "scan_page": [
+   7
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Large type, four indented lines (pādas b and d further indented).",
+   "crop: passA/crops/p007_v1.png",
+   "Page's MS-reading notes (pa. 9, 10, 12) concern commentary lines, not the verse (crop passA/crops/p007_notes.png)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 2
+ },
+ {
+  "n": 4,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एतद्गुह्यं महागुह्यं कथय स्व मम प्रभो ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "52",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 2, unnumbered, in large type at the foot of the page after the commentary closing verse 1 (… उक्तनयेन ॥ १ ॥). The second half (numbered 2) is printed only on scan p. 65, after the commentary on this half.",
+   "Printed with a visible space: 'कथय स्व' (two words), recorded as printed.",
+   "crop: passA/crops/p056_v2a.png; the page's MS note (pa. 6) concerns commentary (crop passA/crops/p056_notes.png)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 3
+ },
+ {
+  "n": 5,
+  "printed_number": "2",
+  "kind": "verse",
+  "deva": "हृदयस्था तु या शक्तिः कौलिकी कुलनायिका । तां मे कथय देवेश येन तृप्तिं लभाम्यहम् ॥ २ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "61",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 2 with the number; large type at the head of the page.",
+   "crop: passA/crops/p065_v2b.png; MS notes pa. 7, 8, 12 concern commentary (crop passA/crops/p065_notes.png)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 4
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "speaker",
+  "deva": "श्रीभैरव उवाच",
+  "scan_page": [
+   67
+  ],
+  "printed_page": "63",
+  "uncertain": [],
+  "notes": [
+   "Speaker line in large type, indented, after the commentary words 'तदत्र प्रश्नसर्वस्वे' (commentary type, not transcribed). The commentary on it follows on the same page before verse 3.",
+   "crop: passA/crops/p067_speaker.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 5
+ },
+ {
+  "n": 7,
+  "printed_number": "3",
+  "kind": "verse",
+  "deva": "शृणु देवि महाभागे उत्तरस्याप्यनुत्तरम् ॥ ३ ॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [],
+  "notes": [
+   "Printed as a half-verse (two lines) with number 3, in large type directly after a block of quoted Prakrit lines in smaller type (not transcribed).",
+   "crop: passA/crops/p069_v3_4.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 6
+ },
+ {
+  "n": 8,
+  "printed_number": "4",
+  "kind": "verse",
+  "deva": "कौलिकोऽयं विधिर्देवि मम हृद्वयोम्न्यवस्थितः । कथयामि सुरेशानि सद्यः कौलिकसिद्धिदम् ॥४॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "65",
+  "uncertain": [
+   "हृद्वयोम्न्य: the type shows the stacked द्व ligature followed by a full यो with no virama sign; read as printed. Alternative: the type may intend द्व्यो (हृद्व्योम्न्यवस्थितः)."
+  ],
+  "notes": [
+   "sic: printed हृद्वयोम्न्यवस्थितः (expected हृद्व्योम्न्यवस्थितः), possibly a type convention for द्व्य; see crop passA/crops/p069_zoom.png.",
+   "Number printed without spaces: ॥४॥.",
+   "crop: passA/crops/p069_v3_4.png; MS note pa. 4 concerns commentary (crop passA/crops/p069_notes.png).",
+   "established d001: A -> हृद्वयोम्न्यवस्थितः; p69 v4: the conjunct is one द्व glyph followed by a full यो (no half-va ligature द्व्य); printed हृद्वयोम्न्य-, sic (expected हृद्व्योम्न्य-); pass A as printed with sic note"
+  ],
+  "footnotes": [],
+  "source_unit_A": 7
+ },
+ {
+  "n": 9,
+  "printed_number": "5",
+  "kind": "verse",
+  "deva": "अथाद्यास्तिथयः सर्वे स्वरा बिन्द्ववसानगाः । तदन्तः कालयोगेन सोमसूर्यौ प्रकीर्तितौ ॥ ५ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [],
+  "notes": [
+   "Preceded by the word 'तद्यथा' in smaller (commentary-size) type on its own indented line, after the commentary closing ॥ ४ ॥; not transcribed as root.",
+   "crop: passA/crops/p101_v4end_5_6.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 8
+ },
+ {
+  "n": 10,
+  "printed_number": "6",
+  "kind": "verse",
+  "deva": "पृथिव्यादीनि तत्त्वानि पुरुषान्तानि पञ्चसु । क्रमात्कादिषु वर्गेषु मकारान्तेषु सुव्रते ॥ ६ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "97",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p101_v4end_5_6.png; zoom passA/crops/p101_zoom.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 9
+ },
+ {
+  "n": 11,
+  "printed_number": "7",
+  "kind": "verse",
+  "deva": "वाय्वग्निसलिलेन्द्राणां धारणानां चतुष्टयम् । तदूर्ध्वं शादि विख्यातं पुरस्ताद्ब्रह्मपञ्चकम् ॥ ७ ॥",
+  "scan_page": [
+   101,
+   102
+  ],
+  "printed_page": "97-98",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 101, second half with the number at the head of scan p. 102; continuous large-type block across the page turn.",
+   "crops: passA/crops/p101_v4end_5_6.png, passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 10
+ },
+ {
+  "n": 12,
+  "printed_number": "8",
+  "kind": "verse",
+  "deva": "अमूला तत्क्रमाज्ज्ञेया क्षान्ता सृष्टिरुदाहृता । सर्वेषामेव मन्त्राणां विद्यानां च यशस्विनि ॥ ८ ॥",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 11
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "इयं योनिः समाख्याता सर्वतन्त्रेषु सर्वदा ।",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "98",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 9, unnumbered, large type, followed by commentary (scan pp. 102-221). The second half with number 9 is printed on scan p. 222.",
+   "Page's MS note (pa. 10, कौलिकसृष्टीति) concerns the commentary line 'तत्राकुलमनुत्तरमेव कौलिकं – सृष्टिरूपमिति', not the verse (crop passA/crops/p102_v9a.png).",
+   "crop: passA/crops/p102_v7_8.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 12
+ },
+ {
+  "n": 14,
+  "printed_number": "9",
+  "kind": "verse",
+  "deva": "चतुर्दशयुतं भद्रे तिथीशान्तसमन्वितम् ॥ ९ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 9 with the number, large type, after the commentary word 'तन्निरूपयति' (commentary type). The first half is unit 12 (scan p. 102).",
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 13
+ },
+ {
+  "n": 15,
+  "printed_number": "10",
+  "kind": "verse",
+  "deva": "तृतीयं ब्रह्म सुश्रोणि हृदयं भैरवात्मनः । एतन्नायोगिनीजातो नारुद्रो लभते स्फुटम् ॥ १० ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 14
+ },
+ {
+  "n": 16,
+  "printed_number": "11",
+  "kind": "verse",
+  "deva": "हृदयं देवदेवस्य सद्यो योगविमुक्तिदम् । अस्योच्चारे कृते सम्यङ्मन्त्रमुद्रागणो महान् ॥ ११ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "218",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'सम्यङ्-' with a hyphen; joined to the next line per protocol.",
+   "crop: passA/crops/p222_v9_11.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 15
+ },
+ {
+  "n": 17,
+  "printed_number": "12",
+  "kind": "verse",
+  "deva": "सद्यस्तन्मुखतामेति स्वदेहावेशलक्षणम् । मुहूर्तं स्मरते यस्तु चुम्बकेनाभिमुद्रितः ॥ १२ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "Whole page is root verses 12-15 in large type.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 16
+ },
+ {
+  "n": 18,
+  "printed_number": "13",
+  "kind": "verse",
+  "deva": "स बध्नाति तदा सर्वं मन्त्रमुद्रागणं नरः । अतीतानागतानर्थान् पृष्टोऽसौ कथयत्यपि ॥ १३ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 17
+ },
+ {
+  "n": 19,
+  "printed_number": "14",
+  "kind": "verse",
+  "deva": "प्रहराद्यदभिप्रेतं देवतारूपमुच्चरन् । साक्षात्पश्यत्यसंदिग्धमाकृष्टं रुद्रशक्तिभिः ॥ १४ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'साक्षात्पश्यत्यसंदिग्ध-' with a hyphen; joined to the next line per protocol.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 18
+ },
+ {
+  "n": 20,
+  "printed_number": "15",
+  "kind": "verse",
+  "deva": "प्रहरद्वयमात्रेण व्योमस्थो जायते स्मरन् । त्रयेण मातरः सर्वा योगीश्वर्यो महाबलाः ॥ १५ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "The द्व ligature + full य here (प्रहरद्वय) is the same glyph sequence as in unit 7 (हृद्वयोम्न्य); useful comparison for that reading.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 19
+ },
+ {
+  "n": 21,
+  "printed_number": "16",
+  "kind": "verse",
+  "deva": "वीरा वीरेश्वराः सिद्धा बलवाञ्छाकिनीगणः । आगत्य समयं दत्त्वा भैरवेण प्रचोदिताः ॥ १६ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p224_v16_18.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 20
+ },
+ {
+  "n": 22,
+  "printed_number": "17",
+  "kind": "verse",
+  "deva": "यच्छन्ति परमां सिद्धिं फलं यद्वा समीहितम् । अनेन सिद्धाः सेत्स्यन्ति साधयन्ति च मन्त्रिणः ॥ १७ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "Spacing of the closing number is tight ('॥ १७॥' / '॥ १७ ॥'); normalised to single spaces.",
+   "crop: passA/crops/p224_v16_18.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 21
+ },
+ {
+  "n": 23,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "यत्किंचिद्भैरवे तन्त्रे सर्वमस्मात्प्रसिद्ध्यति अदृष्टमण्डलोऽप्येवं .......................... ॥ १८ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "Printed abbreviated: after 'अदृष्टमण्डलोऽप्येवं' the fourth line is a dotted line (about 30 dots) followed by ॥ १८ ॥; the dots are rendered here by a run of ellipsis characters. The full second half is printed in large type later on scan p. 255 (unit 23).",
+   "No daṇḍa is printed after 'प्रसिद्ध्यति' (end of line 2), recorded as printed.",
+   "crop: passA/crops/p224_v16_18.png",
+   "established d004: B -> ..........................; p224 v18 (first printing): a row of about 30 uneven printer's dots replaces the fourth quarter; count not significant; rendered as a run of ASCII periods (CONVENTIONS)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 22
+ },
+ {
+  "n": 24,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "अदृष्टमण्डलोऽप्येवं यः कश्चिद्वेत्ति तत्त्वतः । स सिद्धिभाग्भवेन्नित्यं स योगी स च दीक्षितः ॥ १८ ॥",
+  "scan_page": [
+   255
+  ],
+  "printed_page": "251",
+  "uncertain": [
+   "सिद्धिभाग्भवेन्: the letter after भा is a ग whose stem joins the following भ; read as half-form ग् (भाग्भ). Alternative reading as printed full ग: सिद्धिभागभवेन्."
+  ],
+  "notes": [
+   "Second large-type printing of verse 18 (its second half in full, numbered 18 again), after the commentary on 'यत्किंचिद्भैरवे तन्त्रे …' ending ॥ १७ ॥ and the introducing words '… तन्निरूपयति' (commentary type). Unit 22 is the first printing on scan p. 224 with the dotted lacuna.",
+   "Number printed tight: ॥१८॥.",
+   "MS note on this page (pa. 1, परतन्त्रक्रियाकलारूपमिति) concerns the commentary line at the top of the page, not the verse (crop passA/crops/p255_notes.png).",
+   "crop: passA/crops/p255_v18.png; zoom passA/crops/p255_zoom.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 23
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनेन ज्ञातमात्रेण ज्ञायते सर्वशक्तिभिः ।",
+  "scan_page": [
+   257
+  ],
+  "printed_page": "253",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 19, unnumbered, in large type after the commentary ending ॥१८॥; followed by commentary, then the second half (numbered 19) at the head of scan p. 258.",
+   "The MS note on this page (pa. 4) concerns the commentary line 'ततश्च सर्वतो मन्तव्यः …', not the verse (crop passA/crops/p257_notes.png).",
+   "crop: passA/crops/p257_v19a_b.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 24
+ },
+ {
+  "n": 26,
+  "printed_number": "19",
+  "kind": "verse",
+  "deva": "शाकिनीकुलसामान्यो भवेद्योगं विनापि हि ॥ १९ ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 19 with the number, after the commentary word 'तथा' (commentary type).",
+   "crop: passA/crops/p258_v19_20.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 25
+ },
+ {
+  "n": 27,
+  "printed_number": "20",
+  "kind": "verse",
+  "deva": "अविधिज्ञो विधानज्ञो जायते यजनं प्रति ॥ २० ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "Printed as a two-line half-verse with number 20, after 'किं च' (commentary type); no other large-type half of verse 20 is printed before or after it.",
+   "crop: passA/crops/p258_v19_20.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 26
+ },
+ {
+  "n": 28,
+  "printed_number": "21",
+  "kind": "verse",
+  "deva": "कालाग्निमादितः कृत्वा मायान्तं ब्रह्मदेहगम् । शिवो विश्वाद्यनन्तान्तः परं शक्तित्रयं मतम् ॥ २१ ॥",
+  "scan_page": [
+   259
+  ],
+  "printed_page": "255",
+  "uncertain": [],
+  "notes": [
+   "After the commentary word 'तथाहि' (commentary type).",
+   "crop: passA/crops/p259_v21.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 27
+ },
+ {
+  "n": 29,
+  "printed_number": "22",
+  "kind": "verse",
+  "deva": "तदन्तर्वर्ति यत्किंचित्शुद्धमार्गे व्यवस्थितम् । अणुर्विशुद्धमचिरादैश्वरं ज्ञानमश्नुते ॥ २२ ॥",
+  "scan_page": [
+   259,
+   260
+  ],
+  "printed_page": "255-256",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 259, second half with the number at the head of scan p. 260.",
+   "Line 1 is printed 'यत्किंचित्-' (with virama and line-break hyphen) and line 2 begins 'शुद्धमार्गे'; joined literally as printed: 'यत्किंचित्शुद्धमार्गे' (no sandhi applied).",
+   "Line 3 ends 'अचिरा-' with a hyphen; joined to the next line 'दैश्वरं' per protocol.",
+   "crops: passA/crops/p259_v22a.png, passA/crops/p260_v22.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 28
+ },
+ {
+  "n": 30,
+  "printed_number": "23",
+  "kind": "verse",
+  "deva": "तच्चोदकः शिवो ज्ञेयः सर्वज्ञः परमेश्वरः । सर्वगो निर्मलः स्वच्छस्तृप्तः स्वायतनः शुचिः ॥ २३ ॥",
+  "scan_page": [
+   261
+  ],
+  "printed_page": "257",
+  "uncertain": [],
+  "notes": [
+   "After the commentary word 'कथम्' (commentary type).",
+   "Line 3 ends 'स्वच्छ-' with a hyphen; joined to 'स्तृप्तः' per protocol.",
+   "A small raised mark stands above the initial त of 'तच्चोदकः' (crop passA/crops/p261_zoom3.png); it is the editor's footnote reference 1, not part of the text.",
+   "crops: passA/crops/p261_v23.png, passA/crops/p261_zoom1.png, passA/crops/p261_zoom2.png"
+  ],
+  "footnotes": [
+   "Footnote reference 1 at 'तच्चोदकः': footnote 1 at the foot of the page is an explanatory note on the meaning (opening 'अयमत्राभिप्रायः'), not a manuscript reading of the root; not transcribed (crops passA/crops/p261_fn1.png, passA/crops/p261_notes.png)."
+  ],
+  "source_unit_A": 29
+ },
+ {
+  "n": 31,
+  "printed_number": "24",
+  "kind": "verse",
+  "deva": "यथा न्यग्रोधबीजस्थः शक्तिरूपो महाद्रुमः । तथा हृदयबीजस्थं जगदेतच्चराचरम् ॥ २४ ॥",
+  "scan_page": [
+   262
+  ],
+  "printed_page": "258",
+  "uncertain": [],
+  "notes": [
+   "After the commentary line 'एवं विस्तरशोऽभिधाय तात्पर्येण निगमयति' (commentary type, with footnote marker on its last word).",
+   "crop: passA/crops/p262_v24_25.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 30
+ },
+ {
+  "n": 32,
+  "printed_number": "25",
+  "kind": "verse",
+  "deva": "एवं यो वेत्ति तत्त्वेन तस्य निर्वाणगामिनी । दीक्षा भवत्यसंदिग्धा तिलाज्याहुतिवर्जिता ॥ २५ ॥",
+  "scan_page": [
+   262
+  ],
+  "printed_page": "258",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p262_v24_25.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 31
+ },
+ {
+  "n": 33,
+  "printed_number": "26",
+  "kind": "verse",
+  "deva": "मूर्ध्नि वक्त्रे च हृदये गुह्ये मूर्तौ तथैव च । न्यासं कृत्वा शिखां बद्ध्वा सप्तविंशतिमन्त्रिताम् ॥ २६ ॥",
+  "scan_page": [
+   264,
+   265
+  ],
+  "printed_page": "260-261",
+  "uncertain": [
+   "बद्ध्वा: the conjunct is a stacked द over ध with a व-like lower loop; read द्ध्व. Alternative: बद्धा (crop passA/crops/p265_zoom_baddhva.png)."
+  ],
+  "notes": [
+   "First half at the foot of scan p. 264, after the commentary line ending 'इत्याकाङ्क्षां निर्णिनीषुर्ग्रन्थान्तरमवतारयति' (commentary type); second half with the number at the head of scan p. 265. No commentary intervenes: scan p. 265 is entirely root verses 26-30a.",
+   "crops: passA/crops/p264_v26a.png, passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 32
+ },
+ {
+  "n": 34,
+  "printed_number": "27",
+  "kind": "verse",
+  "deva": "एकैकं तु दिशां बन्धं दशानामपि योजयेत् । तालत्रयं पुरा दत्त्वा सशब्दं विघ्नशान्तये ॥ २७ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 33
+ },
+ {
+  "n": 35,
+  "printed_number": "28",
+  "kind": "verse",
+  "deva": "शिखासंख्याभिजप्तेन तोयेनाभ्युक्षयेत्ततः । पुष्पादिकं क्रमात्सर्वं लिङ्गे वा स्थण्डिलेऽथ वा ॥२८॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "Number printed tight: ॥२८॥.",
+   "crops: passA/crops/p265_v26_29.png, passA/crops/p265_v27line.png"
+  ],
+  "footnotes": [
+   "Page foot, line-referenced note: 'पं० ७ ग० पु० शिखासप्ताभिजप्तेनेति पाठः ।' Line 7 of the page is the root line 'शिखासंख्याभिजप्तेन'; i.e. manuscript Ga reads शिखासप्ताभिजप्तेन (crop passA/crops/p265_note_zoom.png)."
+  ],
+  "source_unit_A": 34
+ },
+ {
+  "n": 36,
+  "printed_number": "29",
+  "kind": "verse",
+  "deva": "चतुर्दशाभिजप्तेन पुष्पेणासनकल्पना । तत्र सृष्टिं यजेद्वीरः पुनरेवासनं ततः ॥ २९ ॥",
+  "scan_page": [
+   265
+  ],
+  "printed_page": "261",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p265_v26_29.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 35
+ },
+ {
+  "n": 37,
+  "printed_number": "30",
+  "kind": "verse",
+  "deva": "सृष्टिं तु संपुटीकृत्य पश्चाद्यजनमारभेत् । सर्वतत्त्वसुसंपूर्णां सर्वाभरणभूषिताम् ॥ ३० ॥",
+  "scan_page": [
+   265,
+   266
+  ],
+  "printed_page": "261-262",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 265, second half with the number at the head of scan p. 266; no commentary intervenes.",
+   "crops: passA/crops/p265_v26_29.png, passA/crops/p265_zoom_paścād.png, passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 36
+ },
+ {
+  "n": 38,
+  "printed_number": "31",
+  "kind": "verse",
+  "deva": "यजेद्देवीं महेशानीं सप्तविंशतिमन्त्रिताम् । ततः सुगन्धिपुष्पैस्तु यथाशक्त्या समर्चयेत् ॥ ३१ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 37
+ },
+ {
+  "n": 39,
+  "printed_number": "32",
+  "kind": "verse",
+  "deva": "पूजयेत्परया भक्त्या आत्मानं च निवेदयेत् । एवं यजनमाख्यातमग्निकार्येऽप्ययं विधिः ॥ ३२ ॥",
+  "scan_page": [
+   266
+  ],
+  "printed_page": "262",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'यजनमाख्यात-' with a hyphen; joined to 'मग्निकार्येऽप्ययं' per protocol.",
+   "crop: passA/crops/p266_v29_32.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 38
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कृतपूजाविधिः सम्यक्स्मरन्बीजं प्रसिद्ध्यति ।",
+  "scan_page": [
+   273
+  ],
+  "printed_page": "269",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered half-verse in large type after the commentary line 'किमेवमुपासायां भवति? इत्यवतरति' (commentary type). The commentary on it follows; the next large-type block is verse 33 on scan p. 277.",
+   "Line 1 ends 'सम्यक्-' (virama + hyphen); joined literally to 'स्मरन्बीजं' per protocol.",
+   "crop: passA/crops/p273_v33a.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 39
+ },
+ {
+  "n": 41,
+  "printed_number": "33",
+  "kind": "verse",
+  "deva": "आद्यन्तरहितं बीजं विकसत्तिथिमध्यगम् । हृत्पद्मान्तर्गतं ध्यायेत्सोमांशं नित्यमभ्यस्येत् ॥३३॥",
+  "scan_page": [
+   277
+  ],
+  "printed_page": "273",
+  "uncertain": [],
+  "notes": [
+   "After the commentary line 'तं योगमार्गं निरूपयितुं ग्रन्थशेषोऽवतरति' (commentary type).",
+   "Line 3 ends 'ध्यायेत्-' (virama + hyphen); joined literally to 'सोमांशं' per protocol.",
+   "Number printed tight: ॥३३॥.",
+   "crop: passA/crops/p277_v33.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 40
+ },
+ {
+  "n": 42,
+  "printed_number": "34",
+  "kind": "verse",
+  "deva": "यान्यान्कामयते कामांस्तांस्ताञ्छीघ्रमवाप्नुयात् । अस्मात्प्रत्यक्षतामेति सर्वज्ञत्वं न संशयः ॥ ३४ ॥",
+  "scan_page": [
+   281
+  ],
+  "printed_page": "277",
+  "uncertain": [],
+  "notes": [
+   "After the commentary line 'किम् इत्थमभ्यासे सति भवति? इत्याह' (commentary type).",
+   "Line 1 ends 'कामां-' with a hyphen; joined to 'स्तांस्ताञ्छीघ्रमवाप्नुयात्'.",
+   "crop: passA/crops/p281_v34.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 41
+ },
+ {
+  "n": 43,
+  "printed_number": "35",
+  "kind": "verse",
+  "deva": "एवं मन्त्रफलावाप्तिरित्येतद्रुद्रयामलम् । एतदभ्यासतः सिद्धिः सर्वज्ञत्वमवाप्यते ॥ ३५ ॥",
+  "scan_page": [
+   281,
+   282
+  ],
+  "printed_page": "277-278",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 281 after the commentary words 'सोऽयमुपसंहारग्रन्थः' (commentary type); second half with the number at the head of scan p. 282. No commentary intervenes.",
+   "Running head of scan p. 282 prints the page number '१७८' (sic: printed १७८, expected २७८); the verse text is not affected.",
+   "crops: passA/crops/p281_v35a.png, passA/crops/p282_v35b.png, passA/crops/p282_zoom.png",
+   "established d012: other -> मन्त्रफलावाप्तिरित्येतद्रुद्रयामलम्; p281 v35a: after त two stacked द-forms: द्रु (u-sign and r-stroke) then द्र, i.e. एतद्रुद्रयामलम्; no ह-shape; line-break hyphen after -वाप्ति removed (CONVENTIONS); pass A misread हृदयामलम् (flagged uncertain by pass A)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 42
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपरात्रिंशिका समाप्ता",
+  "scan_page": [
+   286
+  ],
+  "printed_page": "282",
+  "uncertain": [],
+  "notes": [
+   "Closing line of the work, in small type between rules, after the commentator's colophon 'समाप्तमिदं परात्रिंशिकातत्त्वविवरणम् ॥' and a closing verse; it is NOT in the large root-verse type. Included only because it is the work's closing line; it may refer to the volume as a whole rather than the root text alone. Printed without a final daṇḍa.",
+   "crop: passA/crops/p286_colophon.png"
+  ],
+  "footnotes": [],
+  "source_unit_A": 43
+ }
+]
