@@ -456,5 +456,71 @@
    "crop: passB/crops/p259_v21.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": "22",
+  "kind": "verse",
+  "deva": "तदन्तर्वर्ति यत्किंचित्-शुद्धमार्गे व्यवस्थितम् । अणुर्विशुद्धमचिरा-दैश्वरं ज्ञानमश्नुते ॥ २२ ॥",
+  "scan_page": [
+   259,
+   260
+  ],
+  "printed_page": "255-256",
+  "uncertain": [],
+  "notes": [
+   "one printing broken only by the page turn: first half at foot of scan 259, second half at head of scan 260",
+   "line-break hyphens after यत्किंचित् and अचिरा printed and kept literally",
+   "crops: passB/crops/p259_v22a.png, passB/crops/p260_v22b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": "23",
+  "kind": "verse",
+  "deva": "तच्चोदकः शिवो ज्ञेयः सर्वज्ञः परमेश्वरः । सर्वगो निर्मलः स्वच्छ-स्तृप्तः स्वायतनः शुचिः ॥ २३ ॥",
+  "scan_page": [
+   261
+  ],
+  "printed_page": "257",
+  "uncertain": [],
+  "notes": [
+   "after 'कथम्' (commentary)",
+   "line-break hyphen after स्वच्छ printed and kept literally",
+   "crop: passB/crops/p261_v23.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": "24",
+  "kind": "verse",
+  "deva": "यथा न्यग्रोधबीजस्थः शक्तिरूपो महाद्रुमः । तथा हृदयबीजस्थं जगदेतच्चराचरम् ॥ २४ ॥",
+  "scan_page": [
+   262
+  ],
+  "printed_page": "258",
+  "uncertain": [],
+  "notes": [
+   "after 'एवं विस्तरशोऽभिधाय तात्पर्येण निगमयति' (commentary)",
+   "crop: passB/crops/p262_v24.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "25",
+  "kind": "verse",
+  "deva": "एवं यो वेत्ति तत्त्वेन तस्य निर्वाणगामिनी । दीक्षा भवत्यसंदिग्धा तिलाज्याहुतिवर्जिता ॥ २५ ॥",
+  "scan_page": [
+   262
+  ],
+  "printed_page": "258",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p262_v25.png"
+  ],
+  "footnotes": []
  }
 ]
