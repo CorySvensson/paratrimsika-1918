@@ -320,5 +320,142 @@
    "crop: passA/crops/p224_v16_18.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": "17",
+  "kind": "verse",
+  "deva": "यच्छन्ति परमां सिद्धिं फलं यद्वा समीहितम् । अनेन सिद्धाः सेत्स्यन्ति साधयन्ति च मन्त्रिणः ॥ १७ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "Spacing of the closing number is tight ('॥ १७॥' / '॥ १७ ॥'); normalised to single spaces.",
+   "crop: passA/crops/p224_v16_18.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "यत्किंचिद्भैरवे तन्त्रे सर्वमस्मात्प्रसिद्ध्यति अदृष्टमण्डलोऽप्येवं …………………… ॥ १८ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "Printed abbreviated: after 'अदृष्टमण्डलोऽप्येवं' the fourth line is a dotted line (about 30 dots) followed by ॥ १८ ॥; the dots are rendered here by a run of ellipsis characters. The full second half is printed in large type later on scan p. 255 (unit 23).",
+   "No daṇḍa is printed after 'प्रसिद्ध्यति' (end of line 2), recorded as printed.",
+   "crop: passA/crops/p224_v16_18.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "अदृष्टमण्डलोऽप्येवं यः कश्चिद्वेत्ति तत्त्वतः । स सिद्धिभाग्भवेन्नित्यं स योगी स च दीक्षितः ॥ १८ ॥",
+  "scan_page": [
+   255
+  ],
+  "printed_page": "251",
+  "uncertain": [
+   "सिद्धिभाग्भवेन्: the letter after भा is a ग whose stem joins the following भ; read as half-form ग् (भाग्भ). Alternative reading as printed full ग: सिद्धिभागभवेन्."
+  ],
+  "notes": [
+   "Second large-type printing of verse 18 (its second half in full, numbered 18 again), after the commentary on 'यत्किंचिद्भैरवे तन्त्रे …' ending ॥ १७ ॥ and the introducing words '… तन्निरूपयति' (commentary type). Unit 22 is the first printing on scan p. 224 with the dotted lacuna.",
+   "Number printed tight: ॥१८॥.",
+   "MS note on this page (pa. 1, परतन्त्रक्रियाकलारूपमिति) concerns the commentary line at the top of the page, not the verse (crop passA/crops/p255_notes.png).",
+   "crop: passA/crops/p255_v18.png; zoom passA/crops/p255_zoom.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनेन ज्ञातमात्रेण ज्ञायते सर्वशक्तिभिः ।",
+  "scan_page": [
+   257
+  ],
+  "printed_page": "253",
+  "uncertain": [],
+  "notes": [
+   "First half of verse 19, unnumbered, in large type after the commentary ending ॥१८॥; followed by commentary, then the second half (numbered 19) at the head of scan p. 258.",
+   "The MS note on this page (pa. 4) concerns the commentary line 'ततश्च सर्वतो मन्तव्यः …', not the verse (crop passA/crops/p257_notes.png).",
+   "crop: passA/crops/p257_v19a_b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": "19",
+  "kind": "verse",
+  "deva": "शाकिनीकुलसामान्यो भवेद्योगं विनापि हि ॥ १९ ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "Second half of verse 19 with the number, after the commentary word 'तथा' (commentary type).",
+   "crop: passA/crops/p258_v19_20.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "20",
+  "kind": "verse",
+  "deva": "अविधिज्ञो विधानज्ञो जायते यजनं प्रति ॥ २० ॥",
+  "scan_page": [
+   258
+  ],
+  "printed_page": "254",
+  "uncertain": [],
+  "notes": [
+   "Printed as a two-line half-verse with number 20, after 'किं च' (commentary type); no other large-type half of verse 20 is printed before or after it.",
+   "crop: passA/crops/p258_v19_20.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": "21",
+  "kind": "verse",
+  "deva": "कालाग्निमादितः कृत्वा मायान्तं ब्रह्मदेहगम् । शिवो विश्वाद्यनन्तान्तः परं शक्तित्रयं मतम् ॥ २१ ॥",
+  "scan_page": [
+   259
+  ],
+  "printed_page": "255",
+  "uncertain": [],
+  "notes": [
+   "After the commentary word 'तथाहि' (commentary type).",
+   "crop: passA/crops/p259_v21.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": "22",
+  "kind": "verse",
+  "deva": "तदन्तर्वर्ति यत्किंचित्शुद्धमार्गे व्यवस्थितम् । अणुर्विशुद्धमचिरादैश्वरं ज्ञानमश्नुते ॥ २२ ॥",
+  "scan_page": [
+   259,
+   260
+  ],
+  "printed_page": "255-256",
+  "uncertain": [],
+  "notes": [
+   "First half at the foot of scan p. 259, second half with the number at the head of scan p. 260.",
+   "Line 1 is printed 'यत्किंचित्-' (with virama and line-break hyphen) and line 2 begins 'शुद्धमार्गे'; joined literally as printed: 'यत्किंचित्शुद्धमार्गे' (no sandhi applied).",
+   "Line 3 ends 'अचिरा-' with a hyphen; joined to the next line 'दैश्वरं' per protocol.",
+   "crops: passA/crops/p259_v22a.png, passA/crops/p260_v22.png"
+  ],
+  "footnotes": []
  }
 ]
