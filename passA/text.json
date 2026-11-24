@@ -242,5 +242,83 @@
    "crop: passA/crops/p222_v9_11.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": "12",
+  "kind": "verse",
+  "deva": "सद्यस्तन्मुखतामेति स्वदेहावेशलक्षणम् । मुहूर्तं स्मरते यस्तु चुम्बकेनाभिमुद्रितः ॥ १२ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "Whole page is root verses 12-15 in large type.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": "13",
+  "kind": "verse",
+  "deva": "स बध्नाति तदा सर्वं मन्त्रमुद्रागणं नरः । अतीतानागतानर्थान् पृष्टोऽसौ कथयत्यपि ॥ १३ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": "14",
+  "kind": "verse",
+  "deva": "प्रहराद्यदभिप्रेतं देवतारूपमुच्चरन् । साक्षात्पश्यत्यसंदिग्धमाकृष्टं रुद्रशक्तिभिः ॥ १४ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends 'साक्षात्पश्यत्यसंदिग्ध-' with a hyphen; joined to the next line per protocol.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": "15",
+  "kind": "verse",
+  "deva": "प्रहरद्वयमात्रेण व्योमस्थो जायते स्मरन् । त्रयेण मातरः सर्वा योगीश्वर्यो महाबलाः ॥ १५ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "The द्व ligature + full य here (प्रहरद्वय) is the same glyph sequence as in unit 7 (हृद्वयोम्न्य); useful comparison for that reading.",
+   "crop: passA/crops/p223_v12_15.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": "16",
+  "kind": "verse",
+  "deva": "वीरा वीरेश्वराः सिद्धा बलवाञ्छाकिनीगणः । आगत्य समयं दत्त्वा भैरवेण प्रचोदिताः ॥ १६ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "crop: passA/crops/p224_v16_18.png"
+  ],
+  "footnotes": []
  }
 ]
