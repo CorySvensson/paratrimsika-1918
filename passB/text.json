@@ -259,5 +259,119 @@
    "crop: passB/crops/p222_v11.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": "12",
+  "kind": "verse",
+  "deva": "सद्यस्तन्मुखतामेति स्वदेहावेशलक्षणम् । मुहूर्तं स्मरते यस्तु चुम्बकेनाभिमुद्रितः ॥ १२ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p223_v12.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": "13",
+  "kind": "verse",
+  "deva": "स बध्नाति तदा सर्वं मन्त्रमुद्रागणं नरः । अतीतानागतानर्थान् पृष्टोऽसौ कथयत्यपि ॥ १३ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [
+   "बध्नाति: conjunct printed compactly, could be read बध्नाति/बघ्नाति; taken as बध्नाति",
+   "पृष्टोऽसौ: पृ printed in old ligature form"
+  ],
+  "notes": [
+   "crop: passB/crops/p223_v13.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": "14",
+  "kind": "verse",
+  "deva": "प्रहराद्यदभिप्रेतं देवतारूपमुच्चरन् । साक्षात्पश्यत्यसंदिग्ध-माकृष्टं रुद्रशक्तिभिः ॥ १४ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "line-break hyphen after असंदिग्ध printed and kept literally",
+   "crop: passB/crops/p223_v14.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": "15",
+  "kind": "verse",
+  "deva": "प्रहरद्वयमात्रेण व्योमस्थो जायते स्मरन् । त्रयेण मातरः सर्वा योगीश्वर्यो महाबलाः ॥ १५ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "219",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p223_v15.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": "16",
+  "kind": "verse",
+  "deva": "वीरा वीरेश्वराः सिद्धा बलवाञ्छाकिनीगणः । आगत्य समयं दत्त्वा भैरवेण प्रचोदिताः ॥ १६ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "crop: passB/crops/p224_v16.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": "17",
+  "kind": "verse",
+  "deva": "यच्छन्ति परमां सिद्धिं फलं यद्वा समीहितम् । अनेन सिद्धाः सेत्स्यन्ति साधयन्ति च मन्त्रिणः ॥ १७॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [],
+  "notes": [
+   "closing ॥ १७॥ printed with a space only before the numeral",
+   "crop: passB/crops/p224_v17.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "18",
+  "kind": "verse",
+  "deva": "यत्किंचिद्भैरवे तन्त्रे सर्वमस्मात्प्रसिद्ध्यति अदृष्टमण्डलोऽप्येवं .......................... ॥ १८ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "220",
+  "uncertain": [
+   "अदृष्टमण्डलोऽप्येवं: दृ printed in old ligature form"
+  ],
+  "notes": [
+   "first printing of verse 18: the fourth quarter is not printed; a dotted leader (about 26 dots, rendered here as 26 periods) stands in its place before ॥ १८ ॥; the full verse is printed later (scan 255)",
+   "sic: no daṇḍa printed after सर्वमस्मात्प्रसिद्ध्यति at the end of the first half",
+   "crop: passB/crops/p224_v18.png"
+  ],
+  "footnotes": []
  }
 ]
