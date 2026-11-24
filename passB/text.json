@@ -638,5 +638,90 @@
    "crop: passB/crops/p266_v32.png"
   ],
   "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कृतपूजाविधिः सम्यक्-स्मरन्बीजं प्रसिद्ध्यति ।",
+  "scan_page": [
+   273
+  ],
+  "printed_page": "269",
+  "uncertain": [],
+  "notes": [
+   "half-verse in root type, unnumbered, introduced by 'किमेवमुपासायां भवति? इत्यवतरति' (commentary); the next numbered root verse is ॥३३॥ on scan 277",
+   "line-break hyphen after सम्यक् printed and kept literally",
+   "crop: passB/crops/p273_halfverse.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": "33",
+  "kind": "verse",
+  "deva": "आद्यन्तरहितं बीजं विकसत्तिथिमध्यगम् । हृत्पद्मान्तर्गतं ध्यायेत्-सोमांशं नित्यमभ्यसेत् ॥३३॥",
+  "scan_page": [
+   277
+  ],
+  "printed_page": "273",
+  "uncertain": [],
+  "notes": [
+   "after 'तं योगमार्गं निरूपयितुं ग्रन्थशेषोऽवतरति' (commentary)",
+   "line-break hyphen after ध्यायेत् printed and kept literally; closing ॥३३॥ printed without inner spaces",
+   "crop: passB/crops/p277_v33.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "34",
+  "kind": "verse",
+  "deva": "यान्यान्कामयते कामां-स्तांस्ताञ्छीघ्रमवाप्नुयात् । अस्मात्प्रत्यक्षतामेति सर्वज्ञत्वं न संशयः ॥ ३४ ॥",
+  "scan_page": [
+   281
+  ],
+  "printed_page": "277",
+  "uncertain": [],
+  "notes": [
+   "after 'किम् इत्थमभ्यासे सति भवति? इत्याह' (commentary)",
+   "line-break hyphen after कामां printed and kept literally",
+   "crop: passB/crops/p281_v34.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": "35",
+  "kind": "verse",
+  "deva": "एवं मन्त्रफलावाप्ति-रित्येतद्रुद्रयामलम् । एतदभ्यासतः सिद्धिः सर्वज्ञत्वमवाप्यते ॥ ३५ ॥",
+  "scan_page": [
+   281,
+   282
+  ],
+  "printed_page": "277-278",
+  "uncertain": [],
+  "notes": [
+   "one printing broken only by the page turn: first half at foot of scan 281 after 'सोऽयमुपसंहारग्रन्थः' (commentary), second half at head of scan 282",
+   "line-break hyphen after मन्त्रफलावाप्ति printed and kept literally",
+   "crops: passB/crops/p281_v35a.png, passB/crops/p282_v35b.png"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपरात्रिंशिका समाप्ता",
+  "scan_page": [
+   286
+  ],
+  "printed_page": "282",
+  "uncertain": [],
+  "notes": [
+   "centred, medium type, between rules; preceded by the commentator's closing verses (scan 282-286, medium type, numbered 1-21, not root) and the line 'समाप्तमिदं परात्रिंशिकातत्त्वविवरणम् ॥' and the verse 'शतैरेकोनविंशत्या त्रिंशिकेयं विवेचिता । ...'; followed by 'विवृतिश्चात्र तत्र भवत्-श्रीमन्महामाहेश्वराचार्यवर्य-श्रीमदभिनवगुप्ताचार्यविरचिता' (not transcribed)",
+   "crop: passB/crops/p286_colophon.png"
+  ],
+  "footnotes": []
  }
 ]
