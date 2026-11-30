@@ -4,7 +4,7 @@
 
 **Series:** one of the Akṣara Editions, Sanskrit texts transcribed letter by letter from public-domain prints: https://github.com/CorySvensson/sanskrit-akshara-editions
 
-**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
 A letter-by-letter transcription of the ROOT verses of the Parātriṃśikā (also called Parātrīśikā), as printed in large type between Abhinavagupta's commentary (Vivṛti) in Kashmir Series of Texts and Studies XVIII (1918), edited by Mukunda Rāma Śāstrī (died 1921). The print is in the public domain. The commentary itself is not transcribed here.
