@@ -1,5 +1,5 @@
 Parātriṃśikā, root verses, as printed in Kashmir Series of Texts and Studies XVIII (1918, with Abhinavagupta's Vivṛti), ed. Mukunda Rāma Śāstrī.
-Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
+Letter-by-letter transcription from the page images, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
 
 अथ श्रीपरात्रिंशिकाग्रन्थः ।
 श्रीदेवी उवाच
