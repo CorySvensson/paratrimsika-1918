@@ -1,4 +1,4 @@
-# Parātriṃśikā (root verses): the 1918 Kashmir Series print, transcribed clean-room, with every step open to checking
+# Parātriṃśikā (root verses): the 1918 Kashmir Series print, transcribed letter by letter from the page images
 
 **Version 0.9: public review draft.** Corrections are welcome (see "Report a correction" below). Version 1.0 follows an independent human proofreading.
 
@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the ROOT verses of the Parātriṃśikā (also called Parātrīśikā), as printed in large type between Abhinavagupta's commentary (Vivṛti) in Kashmir Series of Texts and Studies XVIII (1918), edited by Mukunda Rāma Śāstrī (died 1921). The print is in the public domain. The commentary itself is not transcribed here.
+A letter-by-letter transcription of the root verses of the Parātriṃśikā (also called Parātrīśikā), as printed in large type between Abhinavagupta's commentary (Vivṛti) in Kashmir Series of Texts and Studies XVIII (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain. The commentary itself is not transcribed here.
 
-It records what is PRINTED: misprints are kept and marked *sic* with the expected form; verses printed in two halves (with commentary between) or printed twice are kept as separate units, as printed; the one manuscript-variant footnote on a root line (verse 28) is kept in `established/text.json`. It is not a translation and not a critical edition.
+It records what is printed: misprints are kept and marked *sic* with the expected form; verses printed in two halves (with commentary between) or printed twice are kept as separate units, as printed; the one manuscript-variant footnote on a root line (verse 28) is kept in `established/text.json`. It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`).
 
@@ -25,7 +25,7 @@ The git history of this repository is part of the evidence: every transcription 
 2. Look up the unit in `established/text.json`; open the scan page given in `scan_page` and read it against our text.
 3. To rebuild from the two passes, run from the repository root, in order: `python3 compare/diff_passes.py`, `python3 compare/tools/establish.py`, `python3 compare/tools/apply_crosscheck.py`, `python3 compare/tools/export_text.py`.
 
-## Limits, stated plainly
+## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
 - One reading is not settled at this resolution: verse 26, बद्ध्वा or बद्धा (see `compare/CROSSCHECK.md`).
 - Third-party e-text readings are not reproduced.
