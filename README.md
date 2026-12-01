@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the root verses of the Parātriṃśikā (also called Parātrīśikā), as printed in large type between Abhinavagupta's commentary (Vivṛti) in Kashmir Series of Texts and Studies XVIII (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain. The commentary itself is not transcribed here.
+A letter-by-letter transcription of the root verses of the Parātriṃśikā (also called Parātrīśikā), as printed in large type between Abhinavagupta's commentary (called Vivṛti on the title page and Tattvaviveka at the head of the text; usually cited as the Parātrīśikāvivaraṇa) in Kashmir Series of Texts and Studies XVIII (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukunda Rāma Shāstrī). The print is in the public domain. The commentary itself is not transcribed here.
 
-It records what is printed: misprints are kept and marked *sic* with the expected form; verses printed in two halves (with commentary between) or printed twice are kept as separate units, as printed; the one manuscript-variant footnote on a root line (verse 28) is kept in `established/text.json`. It is not a translation and not a critical edition.
+It records what is printed: misprints are kept and marked *sic* with the expected form; verses printed in two halves (with commentary between) or printed twice are kept as separate units, as printed; the one footnote giving a manuscript reading on a root line (verse 28; ग० पु०, "the Ga manuscript") is kept in `established/text.json`. It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`).
 
