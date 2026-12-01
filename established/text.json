@@ -139,6 +139,9 @@
    "established d001: A -> हृद्वयोम्न्यवस्थितः; p69 v4: the conjunct is one द्व glyph followed by a full यो (no half-va ligature द्व्य); printed हृद्वयोम्न्य- (sic): either a misprint for हृद्व्योम्न्य- or a type form for द्व्य; kept as printed (pass A)"
   ],
   "footnotes": [],
+  "settled": [
+   "d001"
+  ],
   "source_unit_A": 7
  },
  {
@@ -274,6 +277,9 @@
    "crop: passA/crops/p222_v9_11.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d002"
+  ],
   "source_unit_A": 15
  },
  {
@@ -324,6 +330,9 @@
    "crop: passA/crops/p223_v12_15.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d003"
+  ],
   "source_unit_A": 18
  },
  {
@@ -393,6 +402,9 @@
    "established d004: B -> ..........................; p224 v18 (first printing): a row of about 30 uneven printer's dots replaces the fourth quarter; count not significant; rendered as a run of ASCII periods (CONVENTIONS)"
   ],
   "footnotes": [],
+  "settled": [
+   "d004"
+  ],
   "source_unit_A": 22
  },
  {
@@ -503,6 +515,10 @@
    "crops: passA/crops/p259_v22a.png, passA/crops/p260_v22.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d005",
+   "d006"
+  ],
   "source_unit_A": 28
  },
  {
@@ -523,6 +539,9 @@
   ],
   "footnotes": [
    "Footnote reference 1 at 'तच्चोदकः': footnote 1 at the foot of the page is an explanatory note on the meaning (opening 'अयमत्राभिप्रायः'), not a manuscript reading of the root; not transcribed (crops passA/crops/p261_fn1.png, passA/crops/p261_notes.png)."
+  ],
+  "settled": [
+   "d007"
   ],
   "source_unit_A": 29
  },
@@ -679,6 +698,9 @@
    "crop: passA/crops/p266_v29_32.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d008"
+  ],
   "source_unit_A": 38
  },
  {
@@ -697,6 +719,9 @@
    "crop: passA/crops/p273_v33a.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d009"
+  ],
   "source_unit_A": 39
  },
  {
@@ -716,6 +741,9 @@
    "crop: passA/crops/p277_v33.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d010"
+  ],
   "source_unit_A": 40
  },
  {
@@ -734,6 +762,9 @@
    "crop: passA/crops/p281_v34.png"
   ],
   "footnotes": [],
+  "settled": [
+   "d011"
+  ],
   "source_unit_A": 41
  },
  {
@@ -754,6 +785,9 @@
    "established d012: other -> मन्त्रफलावाप्तिरित्येतद्रुद्रयामलम्; p281 v35a: after त two stacked द-forms: द्रु (u-sign and r-stroke) then द्र, i.e. एतद्रुद्रयामलम्; no ह-shape; line-break hyphen after -वाप्ति removed (CONVENTIONS); pass A misread हृदयामलम् (flagged uncertain by pass A)"
   ],
   "footnotes": [],
+  "settled": [
+   "d012"
+  ],
   "source_unit_A": 42
  },
  {
